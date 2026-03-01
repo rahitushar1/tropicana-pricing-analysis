@@ -1,13 +1,5 @@
 # Tropicana Orange Juice Pricing Analysis
 
-**Course:** BUMK742 – Marketing Analytics for Consulting  
-**School:** Robert H. Smith School of Business, University of Maryland  
-**Project:** #1 – Optimal Pricing Decisions for Tropicana 64oz  
-**Group 3:** Heven Abraha, Haotian Du, Wissal Ezzaki, Tushar Rahi, Julia See  
-**Date:** October 2025
-
----
-
 ## Project Overview
 
 Nick's Grocery is a regional chain with 15 stores seeking to **standardize and optimize the retail price** of Tropicana Orange Juice (64oz) — their top-selling item in the refrigerated OJ category.
